@@ -1,5 +1,5 @@
 {
-  "_generated": "from minecraft 26.3 by tools/generate/generate.js",
+  "_generated": "from minecraft 26.4 by tools/generate/generate.js",
   "nonOccluding": {
     "suffix": [
       "_box",
@@ -14,6 +14,7 @@
     "exact": [
       "barrier",
       "beacon",
+      "brittle_ice",
       "chorus_flower",
       "frosted_ice",
       "honey_block",
@@ -41,6 +42,7 @@
       "slime_block"
     ],
     "except": [
+      "chiseled_packed_ice",
       "packed_ice"
     ]
   },

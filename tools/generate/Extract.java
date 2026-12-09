@@ -35,6 +35,7 @@ import net.minecraft.world.phys.shapes.VoxelShape;
 import net.minecraft.core.component.DataComponentInitializers;
 import net.minecraft.core.component.DataComponents;
 import net.minecraft.world.item.DyeColor;
+import net.minecraft.util.CommonColors;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.alchemy.Potion;
 import net.minecraft.world.effect.MobEffect;
@@ -383,7 +384,7 @@ public class Extract {
     for (var e : colormap.entrySet()) { if (!fc) sb.append(","); fc = false; sb.append("\"").append(e.getKey()).append("\":").append(arr(e.getValue())); }
     sb.append("},\n\"dye\":{");
     DyeColor[] ds = DyeColor.values();
-    for (int i = 0; i < ds.length; i++) { if (i > 0) sb.append(","); sb.append("\"").append(ds[i].getName()).append("\":\"").append(hex(ds[i].getTextureDiffuseColor())).append("\""); }
+    for (int i = 0; i < ds.length; i++) { if (i > 0) sb.append(","); sb.append("\"").append(ds[i].getName()).append("\":\"").append(hex(CommonColors.TEXTURE_TINT_COLORS.pick(ds[i]))).append("\""); }
 
     sb.append("},\n\"effects\":{");
     boolean f = true;

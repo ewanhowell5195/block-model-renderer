@@ -1,5 +1,5 @@
 {
-  "_generated": "from minecraft 26.3 by tools/generate/generate.js",
+  "_generated": "from minecraft 26.4 by tools/generate/generate.js",
   "colormap": {
     "grass": [
       "bush",
@@ -83,7 +83,8 @@
     "weaving": "#78695A",
     "oozing": "#99FFA3",
     "infested": "#8C9B8C",
-    "breath_of_the_nautilus": "#00FFEE"
+    "breath_of_the_nautilus": "#00FFEE",
+    "freezing": "#9EEEEE"
   },
   "team": {
     "black": "#000000",
@@ -181,6 +182,9 @@
     ],
     "long_fire_resistance": [
       "fire_resistance"
+    ],
+    "long_freezing": [
+      "freezing"
     ],
     "long_invisibility": [
       "invisibility"

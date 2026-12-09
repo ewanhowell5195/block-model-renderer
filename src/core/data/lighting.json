@@ -1,5 +1,5 @@
 {
-  "_generated": "from minecraft 26.3 by tools/generate/generate.js",
+  "_generated": "from minecraft 26.4 by tools/generate/generate.js",
   "lightEmission": [
     {
       "value": 15,
@@ -163,6 +163,14 @@
       ]
     },
     {
+      "value": 4,
+      "suffix": [],
+      "exact": [
+        "ice_crystal",
+        "large_amethyst_bud"
+      ]
+    },
+    {
       "value": 7,
       "suffix": [],
       "exact": [
@@ -288,13 +296,6 @@
       "suffix": [],
       "exact": [
         "magma_block"
-      ]
-    },
-    {
-      "value": 4,
-      "suffix": [],
-      "exact": [
-        "large_amethyst_bud"
       ]
     },
     {
@@ -641,6 +642,7 @@
       ],
       "exact": [
         "beacon",
+        "brittle_ice",
         "chorus_flower",
         "chorus_plant",
         "cobweb",
@@ -674,6 +676,7 @@
       ],
       "exact": [
         "beacon",
+        "brittle_ice",
         "chorus_flower",
         "frosted_ice",
         "ice",

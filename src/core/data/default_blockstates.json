@@ -1,5 +1,5 @@
 {
-  "_generated": "from minecraft 26.3 by tools/generate/generate.js",
+  "_generated": "from minecraft 26.4 by tools/generate/generate.js",
   "properties": {
     "age": "0",
     "attached": "false",
@@ -62,6 +62,7 @@
     "part": "foot",
     "persistent": "false",
     "pickles": "1",
+    "playlist_mode": "false",
     "potent_sulfur_state": "dry",
     "power": "0",
     "powered": "false",
@@ -118,7 +119,7 @@
       }
     },
     {
-      "match": "*box|*bud|*rod|amethyst_cluster",
+      "match": "*box|*bud|*rod|amethyst_cluster|ice_crystal",
       "defaults": {
         "facing": "up"
       }
